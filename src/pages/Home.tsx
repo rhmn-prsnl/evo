@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { MonitorPlay, MapPin, Newspaper, ArrowRight, Radio, LayoutGrid, CheckCircle2 } from 'lucide-react';
+import { MonitorPlay, MapPin, Newspaper, ArrowRight, Radio, LayoutGrid, CheckCircle2, Code, Search, Smartphone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const fadeIn = {
@@ -66,7 +66,7 @@ export default function Home() {
                 <div className="bg-white p-4 rounded-2xl border border-slate-200 shadow-lg flex items-center gap-4 shrink-0 transition-transform hover:-translate-y-1">
                   <div className="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center text-indigo-600"><MonitorPlay className="w-6 h-6" /></div>
                   <div>
-                    <div className="text-slate-900 font-bold">Sun TV Prime Slot</div>
+                    <div className="text-slate-900 font-bold">TV Prime Slot</div>
                     <div className="text-indigo-600 text-xs font-bold uppercase tracking-wider">High Regional Reach</div>
                   </div>
                 </div>
@@ -82,7 +82,7 @@ export default function Home() {
                 <div className="bg-white p-4 rounded-2xl border border-slate-200 shadow-lg flex items-center gap-4 shrink-0 transition-transform hover:-translate-y-1">
                   <div className="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center text-indigo-600"><Newspaper className="w-6 h-6" /></div>
                   <div>
-                    <div className="text-slate-900 font-bold">Daily Thanthi Front Page</div>
+                    <div className="text-slate-900 font-bold">News paper Front page</div>
                     <div className="text-indigo-600 text-xs font-bold uppercase tracking-wider">Mass Circulation Secured</div>
                   </div>
                 </div>
@@ -95,7 +95,7 @@ export default function Home() {
       {/* Trust Indicators */}
       <section className="border-y border-slate-200 bg-white py-10">
         <div className="max-w-7xl mx-auto px-6 md:px-12 text-center">
-          <p className="text-xs font-bold uppercase tracking-widest text-slate-400 mb-8">Authorised Booking Partners For Leading Networks</p>
+          <p className="text-xs font-bold uppercase tracking-widest text-slate-400 mb-8">Leading Networks</p>
           <div className="flex flex-wrap justify-center items-center gap-x-12 gap-y-6 opacity-40 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-500">
             <h3 className="text-2xl font-display font-bold">Sun Network</h3>
             <h3 className="text-2xl font-display font-bold">Star Vijay</h3>
@@ -126,9 +126,12 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { icon: <MonitorPlay />, title: "Satellite TV", desc: "Prime-time commercials on leading Tamil and National broadcasters." },
-              { icon: <Newspaper />, title: "Print Media", desc: "Front page and premium insertions in top vernacular and English dailies." },
-              { icon: <MapPin />, title: "Hoardings & OOH", desc: "Strategic billboard placements in high-traffic junctions and highways." }
+              { icon: <MonitorPlay />, title: "Satellite TV", desc: "Prime-time commercials on leading broadcasters." },
+              { icon: <Newspaper />, title: "Print Media", desc: "Front page and premium insertions in top dailies." },
+              { icon: <MapPin />, title: "Hoardings & OOH", desc: "Strategic billboard placements in high-traffic junctions." },
+              { icon: <Code />, title: "Web Development", desc: "Custom, high-performance websites and scalable e-commerce solutions." },
+              { icon: <Search />, title: "SEO Strategy", desc: "Search engine optimization and data-driven digital ad campaigns." },
+              { icon: <Smartphone />, title: "Mobile Apps", desc: "Native and cross-platform digital experiences for iOS and Android." }
             ].map((service, idx) => (
               <div key={idx} className="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                 <div className="w-14 h-14 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center mb-6">

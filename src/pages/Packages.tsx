@@ -1,4 +1,4 @@
-import { CheckCircle2, Building2, Map, Globe } from 'lucide-react';
+import { CheckCircle2, Building2, Map, Globe, Code } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const PACKAGES = [
@@ -46,6 +46,21 @@ const PACKAGES = [
     ],
     price: "Custom Quote",
     highlight: false
+  },
+  {
+    icon: <Code className="w-8 h-8" />,
+    name: "Digital Transformation",
+    target: "Tech-Forward Brands",
+    description: "End-to-end digital enablement and technology infrastructure for online dominance.",
+    features: [
+      "Custom Website Development",
+      "E-commerce & App Development",
+      "Advanced SEO Optimization",
+      "Digital Marketing Campaigns",
+      "Analytics & Performance Tracking"
+    ],
+    price: "Custom Quote",
+    highlight: false
   }
 ];
 
@@ -61,7 +76,7 @@ export default function Packages() {
         </p>
       </div>
 
-      <div className="grid md:grid-cols-3 gap-8">
+      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
         {PACKAGES.map((pkg, index) => (
           <div 
             key={index}

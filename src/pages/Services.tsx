@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Newspaper, MonitorPlay, MapPin, Radio, LayoutGrid } from 'lucide-react';
+import { Newspaper, MonitorPlay, MapPin, Radio, LayoutGrid, Code, Search, Smartphone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const SERVICES = [
@@ -32,6 +32,24 @@ const SERVICES = [
     title: "OTT & Digital Streaming",
     target: "Targeted Viewership",
     description: "Programmatic and direct ad placements on Hotstar, SunNXT, Zee5, and JioCinema during high-traffic events like IPL and movie premieres."
+  },
+  {
+    icon: <Code className="w-8 h-8" />,
+    title: "Web Development",
+    target: "Digital Presence",
+    description: "Custom, high-performance websites, e-commerce platforms, and conversion-optimized landing pages tailored to your brand."
+  },
+  {
+    icon: <Search className="w-8 h-8" />,
+    title: "SEO & Digital Strategy",
+    target: "Search Visibility",
+    description: "Search engine optimization and programmatic digital campaigns to ensure your brand is consistently discovered online."
+  },
+  {
+    icon: <Smartphone className="w-8 h-8" />,
+    title: "Mobile App Development",
+    target: "Mobile Engagement",
+    description: "Native and cross-platform mobile application development for engaging experiences on iOS and Android platforms."
   }
 ];
 
